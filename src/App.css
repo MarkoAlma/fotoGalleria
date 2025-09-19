@@ -1,0 +1,48 @@
+img {
+  object-fit: cover;
+  aspect-ratio: 16/10;
+}
+
+.betu {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+@media screen and (max-width:767px) {
+  .elso {
+    order: 1;
+    max-width:40px !important;
+    max-height:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .masodik {
+    order: 2;
+    max-width:40px !important;
+    max-height:40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container-fluid {
+    min-height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+}
+
+@media screen and (max-width:500px) {
+  .elso {
+    max-width:30px !important;
+    max-height:30px;
+  }
+
+  .masodik {
+    max-width:30px !important;
+    max-height:30px;
+  }
+
+}
